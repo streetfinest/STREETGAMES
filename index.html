@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Rock • Paper • Scissors</h1>
+    <p class="subtitle">Play against the computer</p>
+
+    <section class="card">
+      <div class="scoreboard">
+        <div class="score">
+          <span class="label">You</span>
+          <span id="playerScore" class="value">0</span>
+        </div>
+        <div class="score">
+          <span class="label">Draw</span>
+          <span id="drawScore" class="value">0</span>
+        </div>
+        <div class="score">
+          <span class="label">Computer</span>
+          <span id="computerScore" class="value">0</span>
+        </div>
+      </div>
+
+      <div class="choices">
+        <button class="btn" data-choice="rock">✊ Rock</button>
+        <button class="btn" data-choice="paper">✋ Paper</button>
+        <button class="btn" data-choice="scissors">✌️ Scissors</button>
+      </div>
+
+      <div class="result">
+        <p id="status" class="status">Choose an option to start.</p>
+        <div class="picks">
+          <div class="pick">
+            <span class="pick-title">You picked</span>
+            <span id="playerPick" class="pick-value">—</span>
+          </div>
+          <div class="pick">
+            <span class="pick-title">Computer picked</span>
+            <span id="computerPick" class="pick-value">—</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="resetBtn" class="btn secondary">Reset Score</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Made with ❤️ — Share this game link with friends STRET FINEST MADE IT
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
